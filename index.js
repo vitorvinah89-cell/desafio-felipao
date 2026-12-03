@@ -1,2 +1,2 @@
 let name = "vitor"
-console.log("Hello, World!");
+console.log("nome: " + name)
